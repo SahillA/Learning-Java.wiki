@@ -23,3 +23,23 @@ Example of protected access modifier
 In this example, we have created the two packages pack and my pack. The A class of pack package is public, so can be accessed from outside the package. But msg method of this package is declared as protected, so it can be accessed from outside the class only through inheritance.
 4) public access modifier
 The public access modifier is accessible everywhere. It has the widest scope among all other modifiers.
+
+ =>Constructors in Java
+ Constructor is a block of code, which runs when you usenew keyword in order to instantiate an object. It looks like a method, however it is not a method. Methods have return type but constructors don’t have any return type.
+=>two types of constructor
+Default constructor: It is also known as no-arg constructor. Constructor with no arguments is known as default constructor.
+class Demo
+{
+     public Demo()
+     {
+         System.out.println("This is a default constructor");
+     }
+}
+Parameterized constructor: Constructor with argument list is known as parameterized constructor.
+class Demo
+{
+      public Demo(int num, String str)
+      {
+           System.out.println("This is a parameterized constructor");
+      }
+}
